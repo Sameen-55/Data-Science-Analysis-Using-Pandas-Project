@@ -1,1 +1,2 @@
 # Data-Science-Analysis-Using-Pandas-Project
+This project explores the San Francisco Employee Salaries Dataset using Python Pandas. It focuses on data cleaning, missing value handling, salary analysis, employee compensation, overtime payments, job title analysis, and identifying the highest-paid employees. The goal is to develop practical data analysis skills using real-world government employee salary data.
